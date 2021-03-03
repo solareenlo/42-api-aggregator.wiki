@@ -1,0 +1,16 @@
+# ROWS
+
+ROWS seems like a reserved word so we put it under ``
+
+```mysql
+`ROWS`
+(
+ID INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+clusterID INT,
+name VARCHAR(50),
+number INT,
+updated TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+created TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+FOREIGN KEY (clusterID) REFERENCES CLUSTERS(ID)
+) ENGINE = InnoDB;
+```
